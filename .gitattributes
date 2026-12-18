@@ -1,1 +1,2 @@
-*.psc linguist-language=Text
+*.pcs linguist-language=Text
+*.txt linguist-language=Text
